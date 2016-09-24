@@ -38,7 +38,7 @@ Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/pr
 *Notes:*
 
 - Both libjpeg-turbo and Node.js need either be 64bit or 32bit to compile successfully.
-- If you use a different location, add a `jpeg_root` argument to `npm install` or `node-gyp rebuild`. For example: `node-gyp rebuild --jpeg_root=C:\somewhere\libjpeg-turbo`.
+- If you use a different location, add `jpeg_root` and `with_jpeg` arguments to `npm install` or `node-gyp rebuild`. For example: `node-gyp rebuild --jpeg_root=c:\somewhere\libjpeg-turbo --with_jpeg=true`.
 
 ## Build instructions
 
